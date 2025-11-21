@@ -1,0 +1,12 @@
+body {
+    margin: 0; /* Loại bỏ khoảng cách mặc định của trình duyệt */
+    padding: 0; /* Loại bỏ padding mặc định */
+    display: flex; /* Biến body thành flex container */
+    justify-content: center; /* Căn giữa theo chiều ngang */
+    align-items: center; /* Căn giữa theo chiều dọc */
+    height: 100vh; /* Chiều cao bằng 100% viewport height (toàn màn hình) */
+    font-family: 'Arial', sans-serif; /* Font chữ */
+    background: linear-gradient(135deg, #bc1685, #fca825); /* Gradient nền từ tím sang cam theo góc 135 độ */
+    color: white; /* Màu chữ trắng */
+    text-align: center; /* Căn giữa chữ */
+}
